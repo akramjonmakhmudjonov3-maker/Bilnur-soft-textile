@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="BILNUR SOFT TEXTILE — premium terry bathrobes and textile manufacturing.">
+  <title>BILNUR SOFT TEXTILE | Bathrobe Collection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#">
+      <span class="brand-mark">B</span>
+      <span><strong>BILNUR</strong><small>SOFT TEXTILE</small></span>
+    </a>
+    <nav><a href="#collection">Collection</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <a class="header-cta" href="#collection">Explore collection <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">TEXTILE MANUFACTURING · WHOLESALE</p>
+        <h1>Everyday comfort.<br><em>Exceptional softness.</em></h1>
+        <p class="hero-text">Discover our bathrobe collection, crafted for comfort, quality and timeless simplicity.</p>
+        <a class="primary-button" href="#collection">View collection <span>→</span></a>
+      </div>
+      <div class="hero-art">
+        <div class="hero-image"></div>
+        <div class="hero-note"><span>01 / COLLECTION</span><strong>Premium<br>Bathrobes</strong></div>
+      </div>
+      <div class="hero-bottom"><span>QUALITY IN EVERY THREAD</span><span>EST. BILNUR SOFT TEXTILE</span></div>
+    </section>
+
+    <section class="collection section-wrap" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow">OUR PRODUCTS</p><h2>Bathrobe collection</h2></div>
+        <p class="section-intro">Explore our available models. Contact us for wholesale orders and product details.</p>
+      </div>
+      <div id="productGrid" class="product-grid">
+        <div class="loading">Loading collection…</div>
+      </div>
+      <p id="emptyMessage" class="empty-message" hidden>No products yet. Add your first bathrobe in the management panel below.</p>
+    </section>
+
+    <section class="about section-wrap" id="about">
+      <div class="about-label">B / BILNUR SOFT TEXTILE</div>
+      <div><p class="eyebrow">ABOUT THE BRAND</p><h2>Textiles made<br>for comfort.</h2></div>
+      <p>We present a focused collection of terry bathrobes for wholesale customers, hospitality businesses and textile partners. Product specifications and availability can be confirmed individually.</p>
+    </section>
+
+    <section class="contact section-wrap" id="contact">
+      <div><p class="eyebrow">LET’S WORK TOGETHER</p><h2>Looking for a<br><em>textile partner?</em></h2></div>
+      <p>For wholesale enquiries, product details and cooperation, contact BILNUR SOFT TEXTILE.</p>
+      <a class="primary-button" href="mailto:info@bilnursofttextile.com">Contact us <span>↗</span></a>
+    </section>
+
+    <section class="admin-section section-wrap" id="manage">
+      <details class="admin-panel">
+        <summary><span>CATALOG MANAGEMENT</span><strong>Manage products <b>＋</b></strong></summary>
+        <form id="productForm" class="product-form">
+          <input type="hidden" id="productId">
+          <div class="form-title"><h3 id="formHeading">Add a product</h3><p>Upload a product photo and enter its details.</p></div>
+          <label class="upload-box" for="image">
+            <span class="upload-icon">＋</span><strong>Choose product photograph</strong><small>JPG, PNG or WEBP · max 8 MB</small>
+            <input type="file" id="image" accept="image/png,image/jpeg,image/webp">
+            <img id="imagePreview" alt="Selected product preview" hidden>
+          </label>
+          <div class="form-fields">
+            <label>Product name<input id="name" required maxlength="100" placeholder="Classic Terry Bathrobe"></label>
+            <label>Product code<input id="code" maxlength="50" placeholder="BS-001"></label>
+            <label>Price (USD)<input id="price" type="number" min="0" step="0.01" placeholder="12.00"></label>
+            <label>Sizes<input id="sizes" maxlength="120" placeholder="S, M, L, XL"></label>
+            <label>Colors<input id="colors" maxlength="160" placeholder="White, beige, grey"></label>
+            <label class="full">Description<textarea id="description" rows="3" maxlength="1000" placeholder="Describe the bathrobe..."></textarea></label>
+          </div>
+          <div class="form-actions"><button class="primary-button" type="submit" id="saveButton">Save product <span>→</span></button><button class="text-button" type="button" id="cancelEdit" hidden>Cancel edit</button><span id="formStatus" role="status"></span></div>
+        </form>
+        <div class="admin-list"><h3>Existing products</h3><div id="adminProducts"></div></div>
+      </details>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">B</span><span><strong>BILNUR</strong><small>SOFT TEXTILE</small></span></a><span>© <span id="year"></span> BILNUR SOFT TEXTILE</span><span>PREMIUM TEXTILE · WHOLESALE</span></footer>
+  <script src="/script.js"></script>
+</body>
+</html>
